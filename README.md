@@ -1,12 +1,23 @@
-#  About Me:
-Hello there 👋, <br>-ML/DL enthusiast <br>-🌱 Continuously exploring new techniques and research.<br>-Open to connect: [aryan1732003@gmail.com]<br>
+# Aryan Kumar
 
+**AI/ML engineer · Delhi, India**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/constantaryan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryan1732003@gmail.com) 
+At Agicent Technologies, I’m scaling an AWS predictive maintenance system that helps maintenance teams decide which oil wells to inspect first. The model scores **100 wells in 30 seconds**.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/constantaryan/) · [LeetCode](https://leetcode.com/u/constantaryan/) · [Email me](mailto:aryan1732003@gmail.com)
 
+## Selected projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **[GitHub pull request reviewer](https://github.com/constantaryan/Github-PR-Review-MultiAgent)** — Running four LangGraph agents in parallel cut the tool’s worst-case review time from **3 minutes to 1**.
+- **[YouTube comment sentiment](https://github.com/constantaryan/yt-comment-sentiments-analysis)** — A Chrome extension shows positive, neutral and negative reactions directly on YouTube. Tuning LightGBM raised the model’s **F1 score from 0.64 to 0.86**.
+
+## Tools I use
+
+- **Languages** · Python, SQL, C++
+- **Machine learning** · PyTorch, TensorFlow/Keras, scikit-learn, LightGBM
+- **AI applications** · LangGraph, FastAPI, PostgreSQL, Redis
+- **ML deployment and testing** · AWS SageMaker, Lambda, Docker, MLflow, DVC, pytest
+
+## Work opportunities
+
+I’m open to ML and AI engineering roles in India, remote work from India, and sponsored relocation to Singapore, Germany, the Netherlands, Switzerland or Finland.
