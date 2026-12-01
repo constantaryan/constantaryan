@@ -3,7 +3,7 @@
 At work, I’m scaling a predictive maintenance system on AWS that uses sensor data to help maintenance teams decide which equipment to inspect first.
 Outside work, I built a GitHub pull request reviewer with LangGraph. Four AI agents review each change in parallel and flag uncertain findings for a developer to check.
 
-**Open to remote Machine Learning Engineer and AI Engineer roles.**
+**Open to remote AI/ML roles.**
 
 [![Email Aryan][email-mark]][email] [![Aryan on LinkedIn][linkedin-mark]][linkedin] [![Aryan on LeetCode][leetcode-mark]][leetcode]
 
