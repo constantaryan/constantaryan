@@ -1,6 +1,6 @@
 # Machine learning & AI engineering
 
-I’m Aryan. At **Agicent Technologies**, I’m scaling a predictive maintenance system on AWS. It uses sensor data to help maintenance teams decide which equipment to inspect first. Outside work, I build AI tools for developers, including a code reviewer that hands uncertain cases to a human.
+At **Agicent Technologies**, I’m scaling a predictive maintenance system on AWS. It uses sensor data to help maintenance teams decide which equipment to inspect first. Outside work, I build AI tools for developers, including a code reviewer that hands uncertain cases to a human.
 
 **Open to remote Machine Learning Engineer and AI Engineer roles.**
 
