@@ -11,7 +11,7 @@ Outside work, I built a GitHub pull request reviewer with LangGraph. Four AI age
 
 | Area | Tools I use |
 | :--- | :--- |
-| **Languages** | `Python` `SQL` `C++` |
+| **Languages** | `Python` `C++` |
 | **Model training** | `PyTorch` `TensorFlow` `Keras` `scikit-learn` `LightGBM` |
 | **Tuning & interpretation** | `Optuna` `SHAP` |
 | **Agents & APIs** | `LangGraph` `FastAPI` `Pydantic` |
